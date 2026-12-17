@@ -1,0 +1,211 @@
+ano,mes,competencia,cenario,pacote,item_id,item,unidade,quantidade,preco_unitario,valor_extra,valor_total,moeda,justificativa
+2026,1,2026-01-01,Orcado,Software,SW01,Microsoft 365,licenca,100,120,0,12000,BRL,Premissa aprovada no orcamento anual.
+2026,1,2026-01-01,Realizado,Software,SW01,Microsoft 365,licenca,100,120,0,12000,BRL,Execucao conforme premissa orcamentaria.
+2026,2,2026-02-01,Orcado,Software,SW01,Microsoft 365,licenca,100,120,0,12000,BRL,Premissa aprovada no orcamento anual.
+2026,2,2026-02-01,Realizado,Software,SW01,Microsoft 365,licenca,100,120,0,12000,BRL,Execucao conforme premissa orcamentaria.
+2026,3,2026-03-01,Orcado,Software,SW01,Microsoft 365,licenca,100,120,0,12000,BRL,Premissa aprovada no orcamento anual.
+2026,3,2026-03-01,Realizado,Software,SW01,Microsoft 365,licenca,100,120,0,12000,BRL,Execucao conforme premissa orcamentaria.
+2026,4,2026-04-01,Orcado,Software,SW01,Microsoft 365,licenca,100,120,0,12000,BRL,Premissa aprovada no orcamento anual.
+2026,4,2026-04-01,Realizado,Software,SW01,Microsoft 365,licenca,100,120,0,12000,BRL,Execucao conforme premissa orcamentaria.
+2026,5,2026-05-01,Orcado,Software,SW01,Microsoft 365,licenca,100,120,0,12000,BRL,Premissa aprovada no orcamento anual.
+2026,5,2026-05-01,Realizado,Software,SW01,Microsoft 365,licenca,100,120,0,12000,BRL,Execucao conforme premissa orcamentaria.
+2026,6,2026-06-01,Orcado,Software,SW01,Microsoft 365,licenca,100,120,0,12000,BRL,Premissa aprovada no orcamento anual.
+2026,6,2026-06-01,Realizado,Software,SW01,Microsoft 365,licenca,100,120,0,12000,BRL,Execucao conforme premissa orcamentaria.
+2026,7,2026-07-01,Orcado,Software,SW01,Microsoft 365,licenca,100,120,0,12000,BRL,Premissa aprovada no orcamento anual.
+2026,7,2026-07-01,Realizado,Software,SW01,Microsoft 365,licenca,150,120,0,18000,BRL,CHG-071: 50 novas licencas para expansao comercial a partir de julho; recorrente.
+2026,8,2026-08-01,Orcado,Software,SW01,Microsoft 365,licenca,100,120,0,12000,BRL,Premissa aprovada no orcamento anual.
+2026,8,2026-08-01,Realizado,Software,SW01,Microsoft 365,licenca,150,120,0,18000,BRL,CHG-071: 50 novas licencas para expansao comercial a partir de julho; recorrente.
+2026,9,2026-09-01,Orcado,Software,SW01,Microsoft 365,licenca,100,120,0,12000,BRL,Premissa aprovada no orcamento anual.
+2026,9,2026-09-01,Realizado,Software,SW01,Microsoft 365,licenca,150,120,0,18000,BRL,CHG-071: 50 novas licencas para expansao comercial a partir de julho; recorrente.
+2026,10,2026-10-01,Orcado,Software,SW01,Microsoft 365,licenca,100,120,0,12000,BRL,Premissa aprovada no orcamento anual.
+2026,11,2026-11-01,Orcado,Software,SW01,Microsoft 365,licenca,100,120,0,12000,BRL,Premissa aprovada no orcamento anual.
+2026,12,2026-12-01,Orcado,Software,SW01,Microsoft 365,licenca,100,120,0,12000,BRL,Premissa aprovada no orcamento anual.
+2026,1,2026-01-01,Orcado,Software,SW02,CRM,licenca,50,200,0,10000,BRL,Premissa aprovada no orcamento anual.
+2026,1,2026-01-01,Realizado,Software,SW02,CRM,licenca,50,200,0,10000,BRL,Execucao conforme premissa orcamentaria.
+2026,2,2026-02-01,Orcado,Software,SW02,CRM,licenca,50,200,0,10000,BRL,Premissa aprovada no orcamento anual.
+2026,2,2026-02-01,Realizado,Software,SW02,CRM,licenca,50,200,0,10000,BRL,Execucao conforme premissa orcamentaria.
+2026,3,2026-03-01,Orcado,Software,SW02,CRM,licenca,50,200,0,10000,BRL,Premissa aprovada no orcamento anual.
+2026,3,2026-03-01,Realizado,Software,SW02,CRM,licenca,50,200,0,10000,BRL,Execucao conforme premissa orcamentaria.
+2026,4,2026-04-01,Orcado,Software,SW02,CRM,licenca,50,200,0,10000,BRL,Premissa aprovada no orcamento anual.
+2026,4,2026-04-01,Realizado,Software,SW02,CRM,licenca,50,200,0,10000,BRL,Execucao conforme premissa orcamentaria.
+2026,5,2026-05-01,Orcado,Software,SW02,CRM,licenca,50,200,0,10000,BRL,Premissa aprovada no orcamento anual.
+2026,5,2026-05-01,Realizado,Software,SW02,CRM,licenca,50,200,0,10000,BRL,Execucao conforme premissa orcamentaria.
+2026,6,2026-06-01,Orcado,Software,SW02,CRM,licenca,50,200,0,10000,BRL,Premissa aprovada no orcamento anual.
+2026,6,2026-06-01,Realizado,Software,SW02,CRM,licenca,50,200,0,10000,BRL,Execucao conforme premissa orcamentaria.
+2026,7,2026-07-01,Orcado,Software,SW02,CRM,licenca,50,200,0,10000,BRL,Premissa aprovada no orcamento anual.
+2026,7,2026-07-01,Realizado,Software,SW02,CRM,licenca,80,230,0,18400,BRL,CTR-072: 30 novas licencas e reajuste unitario de 200 para 230 desde julho; recorrente.
+2026,8,2026-08-01,Orcado,Software,SW02,CRM,licenca,50,200,0,10000,BRL,Premissa aprovada no orcamento anual.
+2026,8,2026-08-01,Realizado,Software,SW02,CRM,licenca,80,230,0,18400,BRL,CTR-072: 30 novas licencas e reajuste unitario de 200 para 230 desde julho; recorrente.
+2026,9,2026-09-01,Orcado,Software,SW02,CRM,licenca,50,200,0,10000,BRL,Premissa aprovada no orcamento anual.
+2026,9,2026-09-01,Realizado,Software,SW02,CRM,licenca,80,230,0,18400,BRL,CTR-072: 30 novas licencas e reajuste unitario de 200 para 230 desde julho; recorrente.
+2026,10,2026-10-01,Orcado,Software,SW02,CRM,licenca,50,200,0,10000,BRL,Premissa aprovada no orcamento anual.
+2026,11,2026-11-01,Orcado,Software,SW02,CRM,licenca,50,200,0,10000,BRL,Premissa aprovada no orcamento anual.
+2026,12,2026-12-01,Orcado,Software,SW02,CRM,licenca,50,200,0,10000,BRL,Premissa aprovada no orcamento anual.
+2026,1,2026-01-01,Orcado,Software,SW03,ERP,contrato,1,18000,0,18000,BRL,Premissa aprovada no orcamento anual.
+2026,1,2026-01-01,Realizado,Software,SW03,ERP,contrato,1,18000,0,18000,BRL,Execucao conforme premissa orcamentaria.
+2026,2,2026-02-01,Orcado,Software,SW03,ERP,contrato,1,18000,0,18000,BRL,Premissa aprovada no orcamento anual.
+2026,2,2026-02-01,Realizado,Software,SW03,ERP,contrato,1,18000,0,18000,BRL,Execucao conforme premissa orcamentaria.
+2026,3,2026-03-01,Orcado,Software,SW03,ERP,contrato,1,18000,0,18000,BRL,Premissa aprovada no orcamento anual.
+2026,3,2026-03-01,Realizado,Software,SW03,ERP,contrato,1,18000,0,18000,BRL,Execucao conforme premissa orcamentaria.
+2026,4,2026-04-01,Orcado,Software,SW03,ERP,contrato,1,18000,0,18000,BRL,Premissa aprovada no orcamento anual.
+2026,4,2026-04-01,Realizado,Software,SW03,ERP,contrato,1,18000,0,18000,BRL,Execucao conforme premissa orcamentaria.
+2026,5,2026-05-01,Orcado,Software,SW03,ERP,contrato,1,18000,0,18000,BRL,Premissa aprovada no orcamento anual.
+2026,5,2026-05-01,Realizado,Software,SW03,ERP,contrato,1,18000,0,18000,BRL,Execucao conforme premissa orcamentaria.
+2026,6,2026-06-01,Orcado,Software,SW03,ERP,contrato,1,18000,0,18000,BRL,Premissa aprovada no orcamento anual.
+2026,6,2026-06-01,Realizado,Software,SW03,ERP,contrato,1,18000,0,18000,BRL,Execucao conforme premissa orcamentaria.
+2026,7,2026-07-01,Orcado,Software,SW03,ERP,contrato,1,18000,0,18000,BRL,Premissa aprovada no orcamento anual.
+2026,7,2026-07-01,Realizado,Software,SW03,ERP,contrato,1,18000,45000,63000,BRL,PRJ-073: implantacao extraordinaria do ERP reconhecida integralmente em julho; nao recorrente.
+2026,8,2026-08-01,Orcado,Software,SW03,ERP,contrato,1,18000,0,18000,BRL,Premissa aprovada no orcamento anual.
+2026,8,2026-08-01,Realizado,Software,SW03,ERP,contrato,1,18000,0,18000,BRL,Execucao conforme premissa orcamentaria.
+2026,9,2026-09-01,Orcado,Software,SW03,ERP,contrato,1,18000,0,18000,BRL,Premissa aprovada no orcamento anual.
+2026,9,2026-09-01,Realizado,Software,SW03,ERP,contrato,1,18000,0,18000,BRL,Execucao conforme premissa orcamentaria.
+2026,10,2026-10-01,Orcado,Software,SW03,ERP,contrato,1,18000,0,18000,BRL,Premissa aprovada no orcamento anual.
+2026,11,2026-11-01,Orcado,Software,SW03,ERP,contrato,1,18000,0,18000,BRL,Premissa aprovada no orcamento anual.
+2026,12,2026-12-01,Orcado,Software,SW03,ERP,contrato,1,18000,0,18000,BRL,Premissa aprovada no orcamento anual.
+2026,1,2026-01-01,Orcado,Software,SW04,BI e Analytics,licenca,40,150,0,6000,BRL,Premissa aprovada no orcamento anual.
+2026,1,2026-01-01,Realizado,Software,SW04,BI e Analytics,licenca,40,150,0,6000,BRL,Execucao conforme premissa orcamentaria.
+2026,2,2026-02-01,Orcado,Software,SW04,BI e Analytics,licenca,40,150,0,6000,BRL,Premissa aprovada no orcamento anual.
+2026,2,2026-02-01,Realizado,Software,SW04,BI e Analytics,licenca,40,150,0,6000,BRL,Execucao conforme premissa orcamentaria.
+2026,3,2026-03-01,Orcado,Software,SW04,BI e Analytics,licenca,40,150,0,6000,BRL,Premissa aprovada no orcamento anual.
+2026,3,2026-03-01,Realizado,Software,SW04,BI e Analytics,licenca,40,150,0,6000,BRL,Execucao conforme premissa orcamentaria.
+2026,4,2026-04-01,Orcado,Software,SW04,BI e Analytics,licenca,40,150,0,6000,BRL,Premissa aprovada no orcamento anual.
+2026,4,2026-04-01,Realizado,Software,SW04,BI e Analytics,licenca,40,150,0,6000,BRL,Execucao conforme premissa orcamentaria.
+2026,5,2026-05-01,Orcado,Software,SW04,BI e Analytics,licenca,40,150,0,6000,BRL,Premissa aprovada no orcamento anual.
+2026,5,2026-05-01,Realizado,Software,SW04,BI e Analytics,licenca,40,150,0,6000,BRL,Execucao conforme premissa orcamentaria.
+2026,6,2026-06-01,Orcado,Software,SW04,BI e Analytics,licenca,40,150,0,6000,BRL,Premissa aprovada no orcamento anual.
+2026,6,2026-06-01,Realizado,Software,SW04,BI e Analytics,licenca,40,150,0,6000,BRL,Execucao conforme premissa orcamentaria.
+2026,7,2026-07-01,Orcado,Software,SW04,BI e Analytics,licenca,40,150,0,6000,BRL,Premissa aprovada no orcamento anual.
+2026,7,2026-07-01,Realizado,Software,SW04,BI e Analytics,licenca,40,150,0,6000,BRL,Execucao conforme premissa orcamentaria.
+2026,8,2026-08-01,Orcado,Software,SW04,BI e Analytics,licenca,40,150,0,6000,BRL,Premissa aprovada no orcamento anual.
+2026,8,2026-08-01,Realizado,Software,SW04,BI e Analytics,licenca,50,150,0,7500,BRL,CHG-081: 10 licencas BI adicionais desde agosto; recorrente.
+2026,9,2026-09-01,Orcado,Software,SW04,BI e Analytics,licenca,40,150,0,6000,BRL,Premissa aprovada no orcamento anual.
+2026,9,2026-09-01,Realizado,Software,SW04,BI e Analytics,licenca,50,150,0,7500,BRL,CHG-081: 10 licencas BI adicionais desde agosto; recorrente.
+2026,10,2026-10-01,Orcado,Software,SW04,BI e Analytics,licenca,40,150,0,6000,BRL,Premissa aprovada no orcamento anual.
+2026,11,2026-11-01,Orcado,Software,SW04,BI e Analytics,licenca,40,150,0,6000,BRL,Premissa aprovada no orcamento anual.
+2026,12,2026-12-01,Orcado,Software,SW04,BI e Analytics,licenca,40,150,0,6000,BRL,Premissa aprovada no orcamento anual.
+2026,1,2026-01-01,Orcado,Cloud,CL01,Computacao,unidade,1000,20,0,20000,BRL,Premissa aprovada no orcamento anual.
+2026,1,2026-01-01,Realizado,Cloud,CL01,Computacao,unidade,1000,20,0,20000,BRL,Execucao conforme premissa orcamentaria.
+2026,2,2026-02-01,Orcado,Cloud,CL01,Computacao,unidade,1000,20,0,20000,BRL,Premissa aprovada no orcamento anual.
+2026,2,2026-02-01,Realizado,Cloud,CL01,Computacao,unidade,1000,20,0,20000,BRL,Execucao conforme premissa orcamentaria.
+2026,3,2026-03-01,Orcado,Cloud,CL01,Computacao,unidade,1000,20,0,20000,BRL,Premissa aprovada no orcamento anual.
+2026,3,2026-03-01,Realizado,Cloud,CL01,Computacao,unidade,1000,20,0,20000,BRL,Execucao conforme premissa orcamentaria.
+2026,4,2026-04-01,Orcado,Cloud,CL01,Computacao,unidade,1000,20,0,20000,BRL,Premissa aprovada no orcamento anual.
+2026,4,2026-04-01,Realizado,Cloud,CL01,Computacao,unidade,1000,20,0,20000,BRL,Execucao conforme premissa orcamentaria.
+2026,5,2026-05-01,Orcado,Cloud,CL01,Computacao,unidade,1000,20,0,20000,BRL,Premissa aprovada no orcamento anual.
+2026,5,2026-05-01,Realizado,Cloud,CL01,Computacao,unidade,1000,20,0,20000,BRL,Execucao conforme premissa orcamentaria.
+2026,6,2026-06-01,Orcado,Cloud,CL01,Computacao,unidade,1000,20,0,20000,BRL,Premissa aprovada no orcamento anual.
+2026,6,2026-06-01,Realizado,Cloud,CL01,Computacao,unidade,1000,20,0,20000,BRL,Execucao conforme premissa orcamentaria.
+2026,7,2026-07-01,Orcado,Cloud,CL01,Computacao,unidade,1000,20,0,20000,BRL,Premissa aprovada no orcamento anual.
+2026,7,2026-07-01,Realizado,Cloud,CL01,Computacao,unidade,1300,20,0,26000,BRL,OPS-074: aumento de consumo por novo ambiente desde julho.
+2026,8,2026-08-01,Orcado,Cloud,CL01,Computacao,unidade,1000,20,0,20000,BRL,Premissa aprovada no orcamento anual.
+2026,8,2026-08-01,Realizado,Cloud,CL01,Computacao,unidade,1300,20,0,26000,BRL,OPS-074: aumento de consumo por novo ambiente desde julho.
+2026,9,2026-09-01,Orcado,Cloud,CL01,Computacao,unidade,1000,20,0,20000,BRL,Premissa aprovada no orcamento anual.
+2026,9,2026-09-01,Realizado,Cloud,CL01,Computacao,unidade,1300,20,0,26000,BRL,OPS-074: aumento de consumo por novo ambiente desde julho.
+2026,10,2026-10-01,Orcado,Cloud,CL01,Computacao,unidade,1000,20,0,20000,BRL,Premissa aprovada no orcamento anual.
+2026,11,2026-11-01,Orcado,Cloud,CL01,Computacao,unidade,1000,20,0,20000,BRL,Premissa aprovada no orcamento anual.
+2026,12,2026-12-01,Orcado,Cloud,CL01,Computacao,unidade,1000,20,0,20000,BRL,Premissa aprovada no orcamento anual.
+2026,1,2026-01-01,Orcado,Cloud,CL02,Armazenamento,TB,100,80,0,8000,BRL,Premissa aprovada no orcamento anual.
+2026,1,2026-01-01,Realizado,Cloud,CL02,Armazenamento,TB,95,80,0,7600,BRL,OPS-010: armazenamento abaixo do previsto.
+2026,2,2026-02-01,Orcado,Cloud,CL02,Armazenamento,TB,100,80,0,8000,BRL,Premissa aprovada no orcamento anual.
+2026,2,2026-02-01,Realizado,Cloud,CL02,Armazenamento,TB,95,80,0,7600,BRL,OPS-010: armazenamento abaixo do previsto.
+2026,3,2026-03-01,Orcado,Cloud,CL02,Armazenamento,TB,100,80,0,8000,BRL,Premissa aprovada no orcamento anual.
+2026,3,2026-03-01,Realizado,Cloud,CL02,Armazenamento,TB,95,80,0,7600,BRL,OPS-010: armazenamento abaixo do previsto.
+2026,4,2026-04-01,Orcado,Cloud,CL02,Armazenamento,TB,100,80,0,8000,BRL,Premissa aprovada no orcamento anual.
+2026,4,2026-04-01,Realizado,Cloud,CL02,Armazenamento,TB,95,80,0,7600,BRL,OPS-010: armazenamento abaixo do previsto.
+2026,5,2026-05-01,Orcado,Cloud,CL02,Armazenamento,TB,100,80,0,8000,BRL,Premissa aprovada no orcamento anual.
+2026,5,2026-05-01,Realizado,Cloud,CL02,Armazenamento,TB,95,80,0,7600,BRL,OPS-010: armazenamento abaixo do previsto.
+2026,6,2026-06-01,Orcado,Cloud,CL02,Armazenamento,TB,100,80,0,8000,BRL,Premissa aprovada no orcamento anual.
+2026,6,2026-06-01,Realizado,Cloud,CL02,Armazenamento,TB,95,80,0,7600,BRL,OPS-010: armazenamento abaixo do previsto.
+2026,7,2026-07-01,Orcado,Cloud,CL02,Armazenamento,TB,100,80,0,8000,BRL,Premissa aprovada no orcamento anual.
+2026,7,2026-07-01,Realizado,Cloud,CL02,Armazenamento,TB,95,80,0,7600,BRL,OPS-010: armazenamento abaixo do previsto.
+2026,8,2026-08-01,Orcado,Cloud,CL02,Armazenamento,TB,100,80,0,8000,BRL,Premissa aprovada no orcamento anual.
+2026,8,2026-08-01,Realizado,Cloud,CL02,Armazenamento,TB,95,80,0,7600,BRL,OPS-010: armazenamento abaixo do previsto.
+2026,9,2026-09-01,Orcado,Cloud,CL02,Armazenamento,TB,100,80,0,8000,BRL,Premissa aprovada no orcamento anual.
+2026,9,2026-09-01,Realizado,Cloud,CL02,Armazenamento,TB,95,80,0,7600,BRL,OPS-010: armazenamento abaixo do previsto.
+2026,10,2026-10-01,Orcado,Cloud,CL02,Armazenamento,TB,100,80,0,8000,BRL,Premissa aprovada no orcamento anual.
+2026,11,2026-11-01,Orcado,Cloud,CL02,Armazenamento,TB,100,80,0,8000,BRL,Premissa aprovada no orcamento anual.
+2026,12,2026-12-01,Orcado,Cloud,CL02,Armazenamento,TB,100,80,0,8000,BRL,Premissa aprovada no orcamento anual.
+2026,1,2026-01-01,Orcado,Servicos,SE01,Consultoria,hora,100,180,0,18000,BRL,Premissa aprovada no orcamento anual.
+2026,1,2026-01-01,Realizado,Servicos,SE01,Consultoria,hora,100,180,0,18000,BRL,Execucao conforme premissa orcamentaria.
+2026,2,2026-02-01,Orcado,Servicos,SE01,Consultoria,hora,100,180,0,18000,BRL,Premissa aprovada no orcamento anual.
+2026,2,2026-02-01,Realizado,Servicos,SE01,Consultoria,hora,100,180,0,18000,BRL,Execucao conforme premissa orcamentaria.
+2026,3,2026-03-01,Orcado,Servicos,SE01,Consultoria,hora,100,180,0,18000,BRL,Premissa aprovada no orcamento anual.
+2026,3,2026-03-01,Realizado,Servicos,SE01,Consultoria,hora,100,180,0,18000,BRL,Execucao conforme premissa orcamentaria.
+2026,4,2026-04-01,Orcado,Servicos,SE01,Consultoria,hora,100,180,0,18000,BRL,Premissa aprovada no orcamento anual.
+2026,4,2026-04-01,Realizado,Servicos,SE01,Consultoria,hora,100,180,0,18000,BRL,Execucao conforme premissa orcamentaria.
+2026,5,2026-05-01,Orcado,Servicos,SE01,Consultoria,hora,100,180,0,18000,BRL,Premissa aprovada no orcamento anual.
+2026,5,2026-05-01,Realizado,Servicos,SE01,Consultoria,hora,100,180,0,18000,BRL,Execucao conforme premissa orcamentaria.
+2026,6,2026-06-01,Orcado,Servicos,SE01,Consultoria,hora,100,180,0,18000,BRL,Premissa aprovada no orcamento anual.
+2026,6,2026-06-01,Realizado,Servicos,SE01,Consultoria,hora,100,180,0,18000,BRL,Execucao conforme premissa orcamentaria.
+2026,7,2026-07-01,Orcado,Servicos,SE01,Consultoria,hora,100,180,0,18000,BRL,Premissa aprovada no orcamento anual.
+2026,7,2026-07-01,Realizado,Servicos,SE01,Consultoria,hora,160,180,0,28800,BRL,PRJ-075: 60 horas adicionais de consultoria na implantacao de julho.
+2026,8,2026-08-01,Orcado,Servicos,SE01,Consultoria,hora,100,180,0,18000,BRL,Premissa aprovada no orcamento anual.
+2026,8,2026-08-01,Realizado,Servicos,SE01,Consultoria,hora,100,180,0,18000,BRL,Execucao conforme premissa orcamentaria.
+2026,9,2026-09-01,Orcado,Servicos,SE01,Consultoria,hora,100,180,0,18000,BRL,Premissa aprovada no orcamento anual.
+2026,9,2026-09-01,Realizado,Servicos,SE01,Consultoria,hora,100,180,0,18000,BRL,Execucao conforme premissa orcamentaria.
+2026,10,2026-10-01,Orcado,Servicos,SE01,Consultoria,hora,100,180,0,18000,BRL,Premissa aprovada no orcamento anual.
+2026,11,2026-11-01,Orcado,Servicos,SE01,Consultoria,hora,100,180,0,18000,BRL,Premissa aprovada no orcamento anual.
+2026,12,2026-12-01,Orcado,Servicos,SE01,Consultoria,hora,100,180,0,18000,BRL,Premissa aprovada no orcamento anual.
+2026,1,2026-01-01,Orcado,Servicos,SE02,Suporte,contrato,1,8000,0,8000,BRL,Premissa aprovada no orcamento anual.
+2026,1,2026-01-01,Realizado,Servicos,SE02,Suporte,contrato,1,8000,0,8000,BRL,Execucao conforme premissa orcamentaria.
+2026,2,2026-02-01,Orcado,Servicos,SE02,Suporte,contrato,1,8000,0,8000,BRL,Premissa aprovada no orcamento anual.
+2026,2,2026-02-01,Realizado,Servicos,SE02,Suporte,contrato,1,8000,0,8000,BRL,Execucao conforme premissa orcamentaria.
+2026,3,2026-03-01,Orcado,Servicos,SE02,Suporte,contrato,1,8000,0,8000,BRL,Premissa aprovada no orcamento anual.
+2026,3,2026-03-01,Realizado,Servicos,SE02,Suporte,contrato,1,8000,0,8000,BRL,Execucao conforme premissa orcamentaria.
+2026,4,2026-04-01,Orcado,Servicos,SE02,Suporte,contrato,1,8000,0,8000,BRL,Premissa aprovada no orcamento anual.
+2026,4,2026-04-01,Realizado,Servicos,SE02,Suporte,contrato,1,8000,0,8000,BRL,Execucao conforme premissa orcamentaria.
+2026,5,2026-05-01,Orcado,Servicos,SE02,Suporte,contrato,1,8000,0,8000,BRL,Premissa aprovada no orcamento anual.
+2026,5,2026-05-01,Realizado,Servicos,SE02,Suporte,contrato,1,8000,0,8000,BRL,Execucao conforme premissa orcamentaria.
+2026,6,2026-06-01,Orcado,Servicos,SE02,Suporte,contrato,1,8000,0,8000,BRL,Premissa aprovada no orcamento anual.
+2026,6,2026-06-01,Realizado,Servicos,SE02,Suporte,contrato,1,8000,0,8000,BRL,Execucao conforme premissa orcamentaria.
+2026,7,2026-07-01,Orcado,Servicos,SE02,Suporte,contrato,1,8000,0,8000,BRL,Premissa aprovada no orcamento anual.
+2026,7,2026-07-01,Realizado,Servicos,SE02,Suporte,contrato,1,8000,0,8000,BRL,Execucao conforme premissa orcamentaria.
+2026,8,2026-08-01,Orcado,Servicos,SE02,Suporte,contrato,1,8000,0,8000,BRL,Premissa aprovada no orcamento anual.
+2026,8,2026-08-01,Realizado,Servicos,SE02,Suporte,contrato,1,8000,0,8000,BRL,Execucao conforme premissa orcamentaria.
+2026,9,2026-09-01,Orcado,Servicos,SE02,Suporte,contrato,1,8000,0,8000,BRL,Premissa aprovada no orcamento anual.
+2026,9,2026-09-01,Realizado,Servicos,SE02,Suporte,contrato,1,8000,0,8000,BRL,Execucao conforme premissa orcamentaria.
+2026,10,2026-10-01,Orcado,Servicos,SE02,Suporte,contrato,1,8000,0,8000,BRL,Premissa aprovada no orcamento anual.
+2026,11,2026-11-01,Orcado,Servicos,SE02,Suporte,contrato,1,8000,0,8000,BRL,Premissa aprovada no orcamento anual.
+2026,12,2026-12-01,Orcado,Servicos,SE02,Suporte,contrato,1,8000,0,8000,BRL,Premissa aprovada no orcamento anual.
+2026,1,2026-01-01,Orcado,Pessoal,PE01,Equipe interna,pessoa,10,10000,0,100000,BRL,Premissa aprovada no orcamento anual.
+2026,1,2026-01-01,Realizado,Pessoal,PE01,Equipe interna,pessoa,10,10000,0,100000,BRL,Execucao conforme premissa orcamentaria.
+2026,2,2026-02-01,Orcado,Pessoal,PE01,Equipe interna,pessoa,10,10000,0,100000,BRL,Premissa aprovada no orcamento anual.
+2026,2,2026-02-01,Realizado,Pessoal,PE01,Equipe interna,pessoa,10,10000,0,100000,BRL,Execucao conforme premissa orcamentaria.
+2026,3,2026-03-01,Orcado,Pessoal,PE01,Equipe interna,pessoa,10,10000,0,100000,BRL,Premissa aprovada no orcamento anual.
+2026,3,2026-03-01,Realizado,Pessoal,PE01,Equipe interna,pessoa,10,10000,0,100000,BRL,Execucao conforme premissa orcamentaria.
+2026,4,2026-04-01,Orcado,Pessoal,PE01,Equipe interna,pessoa,10,10000,0,100000,BRL,Premissa aprovada no orcamento anual.
+2026,4,2026-04-01,Realizado,Pessoal,PE01,Equipe interna,pessoa,10,10000,0,100000,BRL,Execucao conforme premissa orcamentaria.
+2026,5,2026-05-01,Orcado,Pessoal,PE01,Equipe interna,pessoa,10,10000,0,100000,BRL,Premissa aprovada no orcamento anual.
+2026,5,2026-05-01,Realizado,Pessoal,PE01,Equipe interna,pessoa,10,10000,0,100000,BRL,Execucao conforme premissa orcamentaria.
+2026,6,2026-06-01,Orcado,Pessoal,PE01,Equipe interna,pessoa,10,10000,0,100000,BRL,Premissa aprovada no orcamento anual.
+2026,6,2026-06-01,Realizado,Pessoal,PE01,Equipe interna,pessoa,9,10000,0,90000,BRL,RH-061: vaga em aberto desde junho; economia recorrente ate setembro.
+2026,7,2026-07-01,Orcado,Pessoal,PE01,Equipe interna,pessoa,10,10000,0,100000,BRL,Premissa aprovada no orcamento anual.
+2026,7,2026-07-01,Realizado,Pessoal,PE01,Equipe interna,pessoa,9,10000,0,90000,BRL,RH-061: vaga em aberto desde junho; economia recorrente ate setembro.
+2026,8,2026-08-01,Orcado,Pessoal,PE01,Equipe interna,pessoa,10,10000,0,100000,BRL,Premissa aprovada no orcamento anual.
+2026,8,2026-08-01,Realizado,Pessoal,PE01,Equipe interna,pessoa,9,10000,0,90000,BRL,RH-061: vaga em aberto desde junho; economia recorrente ate setembro.
+2026,9,2026-09-01,Orcado,Pessoal,PE01,Equipe interna,pessoa,10,10000,0,100000,BRL,Premissa aprovada no orcamento anual.
+2026,9,2026-09-01,Realizado,Pessoal,PE01,Equipe interna,pessoa,9,10000,0,90000,BRL,RH-061: vaga em aberto desde junho; economia recorrente ate setembro.
+2026,10,2026-10-01,Orcado,Pessoal,PE01,Equipe interna,pessoa,10,10000,0,100000,BRL,Premissa aprovada no orcamento anual.
+2026,11,2026-11-01,Orcado,Pessoal,PE01,Equipe interna,pessoa,10,10000,0,100000,BRL,Premissa aprovada no orcamento anual.
+2026,12,2026-12-01,Orcado,Pessoal,PE01,Equipe interna,pessoa,10,10000,0,100000,BRL,Premissa aprovada no orcamento anual.
+2026,1,2026-01-01,Orcado,Pessoal,PE02,Treinamento,turma,1,3000,0,3000,BRL,Premissa aprovada no orcamento anual.
+2026,1,2026-01-01,Realizado,Pessoal,PE02,Treinamento,turma,1,3000,0,3000,BRL,Execucao conforme premissa orcamentaria.
+2026,2,2026-02-01,Orcado,Pessoal,PE02,Treinamento,turma,1,3000,0,3000,BRL,Premissa aprovada no orcamento anual.
+2026,2,2026-02-01,Realizado,Pessoal,PE02,Treinamento,turma,1,3000,0,3000,BRL,Execucao conforme premissa orcamentaria.
+2026,3,2026-03-01,Orcado,Pessoal,PE02,Treinamento,turma,1,3000,0,3000,BRL,Premissa aprovada no orcamento anual.
+2026,3,2026-03-01,Realizado,Pessoal,PE02,Treinamento,turma,1,3000,0,3000,BRL,Execucao conforme premissa orcamentaria.
+2026,4,2026-04-01,Orcado,Pessoal,PE02,Treinamento,turma,1,3000,0,3000,BRL,Premissa aprovada no orcamento anual.
+2026,4,2026-04-01,Realizado,Pessoal,PE02,Treinamento,turma,1,3000,0,3000,BRL,Execucao conforme premissa orcamentaria.
+2026,5,2026-05-01,Orcado,Pessoal,PE02,Treinamento,turma,1,3000,0,3000,BRL,Premissa aprovada no orcamento anual.
+2026,5,2026-05-01,Realizado,Pessoal,PE02,Treinamento,turma,1,3000,0,3000,BRL,Execucao conforme premissa orcamentaria.
+2026,6,2026-06-01,Orcado,Pessoal,PE02,Treinamento,turma,1,3000,0,3000,BRL,Premissa aprovada no orcamento anual.
+2026,6,2026-06-01,Realizado,Pessoal,PE02,Treinamento,turma,1,3000,0,3000,BRL,Execucao conforme premissa orcamentaria.
+2026,7,2026-07-01,Orcado,Pessoal,PE02,Treinamento,turma,1,3000,0,3000,BRL,Premissa aprovada no orcamento anual.
+2026,7,2026-07-01,Realizado,Pessoal,PE02,Treinamento,turma,1,3000,0,3000,BRL,Execucao conforme premissa orcamentaria.
+2026,8,2026-08-01,Orcado,Pessoal,PE02,Treinamento,turma,1,3000,0,3000,BRL,Premissa aprovada no orcamento anual.
+2026,8,2026-08-01,Realizado,Pessoal,PE02,Treinamento,turma,1,3000,0,3000,BRL,Execucao conforme premissa orcamentaria.
+2026,9,2026-09-01,Orcado,Pessoal,PE02,Treinamento,turma,1,3000,0,3000,BRL,Premissa aprovada no orcamento anual.
+2026,9,2026-09-01,Realizado,Pessoal,PE02,Treinamento,turma,1,3000,0,3000,BRL,Execucao conforme premissa orcamentaria.
+2026,10,2026-10-01,Orcado,Pessoal,PE02,Treinamento,turma,1,3000,0,3000,BRL,Premissa aprovada no orcamento anual.
+2026,11,2026-11-01,Orcado,Pessoal,PE02,Treinamento,turma,1,3000,0,3000,BRL,Premissa aprovada no orcamento anual.
+2026,12,2026-12-01,Orcado,Pessoal,PE02,Treinamento,turma,1,3000,0,3000,BRL,Premissa aprovada no orcamento anual.

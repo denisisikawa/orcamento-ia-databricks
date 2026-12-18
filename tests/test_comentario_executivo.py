@@ -8,7 +8,8 @@ NB = ROOT / "Comentario-Executivo.ipynb"
 
 def invoke(caso="original", idioma="PT-BR", endpoint="", spark=None, **extra):
     values = dict(fonte_csv=str(ROOT/"data/base_orcamento.csv"), pacote="Software", mes="7",
-                  caso=caso, idioma=idioma, modelo_ia=endpoint)
+                  caso=caso, idioma=idioma, modelo_ia=endpoint,
+                  modo="Comentario CFO / CFO commentary", pergunta="")
     values.update(extra)
     html = []
     class Widgets:
@@ -102,5 +103,52 @@ class ExecutiveNotebookTest(unittest.TestCase):
         self.assertEqual(env["executivo"]("PT-BR",lambda p:json.dumps(reply))[0],"accepted")
         self.assertEqual(env["contexto_gerencial"]()["centavos_brl"]["DESVIO_ORCADO"],0)
 
-if __name__ == "__main__":
-    unittest.main()
+
+
+class InvestigationNotebookTest(unittest.TestCase):
+    def run_question(self, question, output, idioma="PT-BR", caso="original"):
+        calls = []
+        def sql(query, args):
+            calls.append(args["pedido"])
+            return SimpleNamespace(first=lambda: {"resposta": json.dumps(output)})
+        env, html = invoke(caso=caso, idioma=idioma, endpoint="system.ai.gpt-oss-120b",
+                           spark=SimpleNamespace(sql=sql), modo="Investigacao / Investigation",
+                           pergunta=question)
+        return env, html, calls
+
+    def test_july_vs_run_rate_questions_have_different_contextual_answers(self):
+        july = dict(status="supported", resposta="O ERP pontual explica {{PRJ-073}} do desvio de julho.",
+                    limite="O ERP não deve ser extrapolado para agosto.", fontes=["PRJ-073"])
+        trend = dict(status="supported", resposta="Agosto ficou {{M08_DESVIO}} acima do orçamento e setembro, {{M09_DESVIO}}.",
+                     limite="Os totais dos meses seguintes não confirmam qual contrato causou o aumento.", fontes=[])
+        a, _, ca = self.run_question("O que explica julho?", july)
+        b, html, cb = self.run_question("O gasto mudou de patamar em agosto e setembro?", trend)
+        self.assertEqual(a["estado_investigacao"], "accepted")
+        self.assertEqual(b["estado_investigacao"], "accepted")
+        self.assertNotEqual(a["resposta_investigacao"], b["resposta_investigacao"])
+        info = json.loads(cb[0].split("\n", 1)[1])
+        self.assertNotEqual(json.loads(ca[0].split("\n", 1)[1])["pergunta"], info["pergunta"])
+        self.assertIsNone(info["fatos"]["serie_mensal"][9]["realizado"])
+        self.assertEqual(info["fatos"]["centavos_brl"]["M08_DESVIO"], 1590000)
+        self.assertEqual(html[-1].count("R$ 15,9 mil"), 2)
+
+    def test_insufficient_data_and_english(self):
+        out = dict(status="insufficient", resposta="October actuals are not in the dataset.",
+                   limite="Load October actuals before comparing them to budget.", fontes=[])
+        env, html, calls = self.run_question("What caused the October variance?", out, idioma="EN")
+        self.assertEqual(env["resposta_investigacao"]["status"], "insufficient")
+        self.assertIn("Insufficient data", html[-1])
+        self.assertIn("directly in English", calls[0])
+
+    def test_rejects_unknown_actual_and_unavailable_citation(self):
+        out = dict(status="supported", resposta="Outubro ficou {{M10_REALIZADO}}.",
+                   limite="Confira o realizado.", fontes=[])
+        self.assertEqual(self.run_question("Outubro?", out)[0]["estado_investigacao"], "rejected")
+        out.update(resposta="A nota explica o desvio.", fontes=["CHG-071"])
+        self.assertEqual(self.run_question("Licenças?", out, caso="sem_evidencia")[0]["estado_investigacao"], "rejected")
+
+    def test_blank_question_does_not_call_model(self):
+        env, _, calls = self.run_question(" ", {})
+        self.assertEqual(env["estado_investigacao"],"invalid_question")
+        self.assertEqual(calls,[])
+

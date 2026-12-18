@@ -3,6 +3,8 @@
 [English below](#ai-assisted-budget-variance-in-databricks--part-1) · [Comentário para CFO / CFO commentary](#comentário-para-cfo--cfo-commentary)
 **Comece por / Start with:** [Comentario-Executivo.ipynb](Comentario-Executivo.ipynb). Na última célula, copie o título e o parágrafo; as referências ficam à parte. Selecione `idioma` (`PT-BR` ou `EN`). / Copy the headline and paragraph from the final cell; references are shown separately. Select `idioma` (`PT-BR` or `EN`). O teste local simula o endpoint; nenhuma saída nativa desse notebook foi confirmada. / Local tests simulate the endpoint; native output from this notebook has not been confirmed.
 
+**Investigue uma pergunta / Investigate a question:** escolha `modo = Investigacao / Investigation`, escreva em `pergunta` e execute novamente. A IA recebe a série mensal do pacote e as evidências da bridge do mês selecionado. Não atribui causas de um mês a outro sem evidência. / Select this mode, enter a question in `pergunta` and rerun. The model receives the monthly series and bridge evidence for the selected month; it must not transfer causes between months without evidence.
+
 Laboratório de FP&A com dados 100% sintéticos, sem dados de empregador ou credenciais. O caso separa o cálculo financeiro, o resumo baseado na fonte e o uso opcional de IA.
 
 **Pergunta:** por que Software ultrapassou o orçamento em julho de 2026?

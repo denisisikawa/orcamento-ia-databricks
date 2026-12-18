@@ -1,0 +1,67 @@
+{
+  "cases": {
+    "original": {
+      "actual_cents": 10540000,
+      "budget_cents": 4600000,
+      "evidence": [
+        {
+          "classification": "recorrente",
+          "id": "CHG-071",
+          "item": "Microsoft 365",
+          "variance_cents": 600000
+        },
+        {
+          "classification": "recorrente",
+          "id": "CTR-072",
+          "item": "CRM",
+          "variance_cents": 840000
+        },
+        {
+          "classification": "pontual",
+          "id": "PRJ-073",
+          "item": "ERP",
+          "variance_cents": 4500000
+        }
+      ],
+      "explained_cents": 5940000,
+      "unexplained_cents": 0,
+      "unexplained_items": [],
+      "variance_cents": 5940000
+    },
+    "sem_evidencia": {
+      "actual_cents": 10540000,
+      "budget_cents": 4600000,
+      "evidence": [
+        {
+          "classification": "recorrente",
+          "id": "CTR-072",
+          "item": "CRM",
+          "variance_cents": 840000
+        },
+        {
+          "classification": "pontual",
+          "id": "PRJ-073",
+          "item": "ERP",
+          "variance_cents": 4500000
+        }
+      ],
+      "explained_cents": 5340000,
+      "unexplained_cents": 600000,
+      "unexplained_items": [
+        {
+          "item": "Microsoft 365",
+          "variance_cents": 600000
+        }
+      ],
+      "variance_cents": 5940000
+    }
+  },
+  "csv_sha256": "bf7b5c18a0fd77fc4788cc2aeffef03f2a9cf5019e5d19fcde88f67cb42347aa",
+  "currency": "BRL",
+  "execution": "local notebook; no model endpoint",
+  "month": "2026-07",
+  "notebook_sha256": "a4b098312bc6dc777cdc2bc3b9611b00c9657172462a18c9625c8fd1f54f30f4",
+  "package": "Software",
+  "schema_version": 1,
+  "source": "synthetic fixture"
+}

@@ -28,6 +28,20 @@ python -m unittest discover -s tests -v
 
 Os testes executam as células do notebook com os controles do Databricks simulados. Não consultam um modelo remoto.
 
+## Prova reproduzível / Reproducible evidence
+
+[Relatório interativo no portfólio / Interactive portfolio case](https://denisisikawa.github.io/business-science-lab/fpa-variance/) · [Resultado em JSON / Machine-readable results](results/part-one.json)
+
+O comando abaixo executa localmente as mesmas células do notebook com o endpoint vazio, gera os dois cenários e registra os hashes do CSV e notebook. Os testes conferem que os valores permanecem iguais quando a nota é retirada e que o arquivo publicado continua reproduzível.
+
+```bash
+python tools/export_evidence.py --check
+# After intentionally changing the synthetic inputs:
+python tools/export_evidence.py
+```
+
+The JSON is a local, deterministic notebook export. It is not a Databricks endpoint response.
+
 ## Rodar no Databricks Free Edition
 
 1. Na pasta Git existente, use **Pull** para obter a versão atual. Se ainda não tiver a pasta, abra **Workspace → Create → Git folder**, selecione GitHub e cole `https://github.com/denisisikawa/orcamento-ia-databricks.git`.

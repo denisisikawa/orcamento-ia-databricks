@@ -132,8 +132,13 @@ class InvestigationNotebookTest(unittest.TestCase):
         self.assertIn("or start from the default monthly summary", cb[0])
         info = json.loads(cb[0].split("\n", 1)[1])
         self.assertNotEqual(json.loads(ca[0].split("\n", 1)[1])["pergunta"], info["pergunta"])
-        self.assertIsNone(info["fatos"]["serie_mensal"][9]["realizado"])
-        self.assertEqual(info["fatos"]["centavos_brl"]["M08_DESVIO"], 1590000)
+        self.assertIsNone(info["fatos"]["monthly_totals"][9]["realizado"])
+        self.assertEqual(info["fatos"]["display_amounts_brl"]["M08_DESVIO"]["display"], "R$ 15,9 mil")
+        self.assertEqual(info["fatos"]["monthly_totals"][7]["evidence_scope"],
+                         "aggregate_only_no_cause_evidence_provided")
+        self.assertEqual(info["fatos"]["bridge_notes"]["PRJ-073"]["month"], 7)
+        self.assertNotIn("centavos_brl", info["fatos"])
+        self.assertIn("do not establish its cause", cb[0])
         self.assertEqual(html[-1].count("R$ 15,9 mil"), 2)
 
     def test_insufficient_data_and_english(self):
@@ -156,3 +161,10 @@ class InvestigationNotebookTest(unittest.TestCase):
         self.assertEqual(env["estado_investigacao"],"invalid_question")
         self.assertEqual(calls,[])
 
+
+    def test_rejects_extra_currency_unit_even_with_correct_amount_marker(self):
+        for idioma, unit in [("PT-BR", "centavos"), ("PT-BR", "mil reais"), ("EN", "cents")]:
+            out = dict(status="supported", resposta="Above budget: {{M08_DESVIO}} " + unit + ".",
+                       limite="Review the ledger before updating the forecast.", fontes=[])
+            env, _, _ = self.run_question("August?", out, idioma=idioma)
+            self.assertEqual(env["estado_investigacao"], "rejected", unit)

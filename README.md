@@ -1,6 +1,8 @@
 # Orçamento com IA no Databricks · Parte 1
 
 [English below](#ai-assisted-budget-variance-in-databricks--part-1) · [Comentário para CFO / CFO commentary](#comentário-para-cfo--cfo-commentary)
+**Comece por / Start with:** [Comentario-Executivo.ipynb](Comentario-Executivo.ipynb). Na última célula, copie o título e o parágrafo; as referências ficam à parte. Selecione `idioma` (`PT-BR` ou `EN`). / Copy the headline and paragraph from the final cell; references are shown separately. Select `idioma` (`PT-BR` or `EN`). O teste local simula o endpoint; nenhuma saída nativa desse notebook foi confirmada. / Local tests simulate the endpoint; native output from this notebook has not been confirmed.
+
 Laboratório de FP&A com dados 100% sintéticos, sem dados de empregador ou credenciais. O caso separa o cálculo financeiro, o resumo baseado na fonte e o uso opcional de IA.
 
 **Pergunta:** por que Software ultrapassou o orçamento em julho de 2026?

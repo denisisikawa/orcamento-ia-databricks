@@ -5,6 +5,8 @@
 
 **Investigue uma pergunta / Investigate a question:** escolha `modo = Investigacao / Investigation`, escreva em `pergunta` e execute novamente. A IA recebe a série mensal do pacote e as evidências da bridge do mês selecionado. Não atribui causas de um mês a outro sem evidência. / Select this mode, enter a question in `pergunta` and rerun. The model receives the monthly series and bridge evidence for the selected month; it must not transfer causes between months without evidence.
 
+**Padrão de comunicação / Communication standard:** tom formal, linguagem clara e conclusão primeiro. Em Investigação, a resposta seleciona evidências específicas para a pergunta, em vez de repetir o resumo padrão. / Formal, plain language with the conclusion first. Investigation selects evidence for the question rather than repeating the default summary.
+
 Laboratório de FP&A com dados 100% sintéticos, sem dados de empregador ou credenciais. O caso separa o cálculo financeiro, o resumo baseado na fonte e o uso opcional de IA.
 
 **Pergunta:** por que Software ultrapassou o orçamento em julho de 2026?

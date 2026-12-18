@@ -7,6 +7,8 @@
 
 **Padrão de comunicação / Communication standard:** tom formal, linguagem clara e conclusão primeiro. Em Investigação, a resposta seleciona evidências específicas para a pergunta, em vez de repetir o resumo padrão. / Formal, plain language with the conclusion first. Investigation selects evidence for the question rather than repeating the default summary.
 
+**Evidência nativa / Native evidence:** [Comentário CFO em inglês com uma nota removida / English CFO commentary with one note removed](results/cfo-missing-evidence-native.md). O total não muda: BRL 53.4k com suporte e BRL 6k sem causa documentada. / The total is unchanged: BRL 53.4k supported and BRL 6k with no documented cause.
+
 Laboratório de FP&A com dados 100% sintéticos, sem dados de empregador ou credenciais. O caso separa o cálculo financeiro, o resumo baseado na fonte e o uso opcional de IA.
 
 **Pergunta:** por que Software ultrapassou o orçamento em julho de 2026?

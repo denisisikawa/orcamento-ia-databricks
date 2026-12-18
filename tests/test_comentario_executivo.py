@@ -17,7 +17,7 @@ def invoke(caso="original", idioma="PT-BR", endpoint="", spark=None, **extra):
         def dropdown(self, *args): pass
         def get(self, key): return values[key]
     scope = dict(dbutils=SimpleNamespace(widgets=Widgets()), display=lambda x: None,
-                 displayHTML=html.append, print=lambda *a: None, spark=spark)
+                 displayHTML=html.append, print=lambda *a: None, spark=spark, _test_widgets=values)
     for i, cell in enumerate(json.loads(NB.read_text(encoding="utf-8"))["cells"]):
         if cell["cell_type"] == "code":
             exec(compile("".join(cell["source"]), f"{NB}:cell-{i}", "exec"), scope)
@@ -34,7 +34,8 @@ def response(missing=False, en=False):
     if missing:
         p = ("Em julho, Software somou {{REALIZADO}}, {{DESVIO_ORCADO}} acima do orçamento. A implantação pontual "
              "do ERP explica {{PONTUAL}} e deve ficar fora da base recorrente. Confirme a continuidade de "
-             "{{RECORRENTE}} do CRM e investigue {{SEM_EVIDENCIA}} de Microsoft 365 antes de rever a previsão.")
+             "{{RECORRENTE}} do CRM. Dos {{COM_EVIDENCIA}} com evidência, investigue separadamente "
+             "os {{SEM_EVIDENCIA}} sem causa documentada antes de rever a previsão.")
         return dict(titulo="Software: separar o ERP e investigar a lacuna", comentario=p, fontes=SOURCES[:2])
     p = ("Software somou {{REALIZADO}} em julho, {{DESVIO_ORCADO}} acima do orçamento. A implantação pontual "
          "do ERP explicou {{PONTUAL}}, ou {{PCT_PONTUAL}} do desvio. A recomendação é excluir esse gasto da "
@@ -168,3 +169,43 @@ class InvestigationNotebookTest(unittest.TestCase):
                        limite="Review the ledger before updating the forecast.", fontes=[])
             env, _, _ = self.run_question("August?", out, idioma=idioma)
             self.assertEqual(env["estado_investigacao"], "rejected", unit)
+
+class CFORegressionTest(unittest.TestCase):
+    def test_slide_rejects_duplicated_units_in_both_languages(self):
+        for idioma, unit in [("EN", "centavos"), ("EN", " cents"), ("PT-BR", " mil reais")]:
+            env, _ = invoke(idioma=idioma)
+            out = response(en=idioma=="EN")
+            out["comentario"] = out["comentario"].replace("{{PONTUAL}}", "{{PONTUAL}} " + unit.strip())
+            self.assertEqual(env["executivo"](idioma, lambda _: json.dumps(out))[0],"rejected")
+
+    def test_rerunning_only_the_final_cell_does_not_use_previous_scenario(self):
+        calls = []
+        def unexpected(*args, **kwargs):
+            calls.append((args,kwargs))
+            raise AssertionError("Stale inputs reached AI")
+        env, html = invoke(idioma="EN", spark=SimpleNamespace(sql=unexpected))
+        env["_test_widgets"].update(caso="sem_evidencia", modelo_ia="system.ai.gpt-oss-120b")
+        env.pop("slide", None)
+        final = json.loads(NB.read_text(encoding="utf-8"))["cells"][-1]
+        exec(compile("".join(final["source"]), "final", "exec"), env)
+        self.assertEqual(calls, [])
+        self.assertIn("Select Run all", html[-1])
+        self.assertNotIn("slide", env)
+
+    def test_missing_evidence_scenario_runs_with_53_4k_documented_and_6k_unexplained(self):
+        calls = []
+        def sql(query, args):
+            calls.append(json.loads(args["pedido"].split("\n",1)[1]))
+            out = dict(titulo="July software overspend: verify the remaining gap",
+                       comentario="July software spending totaled {{REALIZADO}}, {{DESVIO_ORCADO}} above budget. Documentation supports {{COM_EVIDENCIA}}, including the one-time ERP rollout of {{PONTUAL}} and documented CRM changes of {{RECORRENTE}}. The remaining {{SEM_EVIDENCIA}} is unexplained. Confirm the missing evidence before updating the recurring forecast.",
+                       fontes=SOURCES[:2])
+            return SimpleNamespace(first=lambda: {"resposta":json.dumps(out)})
+        env, html = invoke(idioma="EN", caso="sem_evidencia", endpoint="system.ai.gpt-oss-120b",
+                           spark=SimpleNamespace(sql=sql))
+        self.assertEqual(env["estado_slide"], "accepted")
+        self.assertEqual(calls[0]["caso"], "sem_evidencia")
+        self.assertNotIn("CHG-071", calls[0]["fontes"])
+        self.assertNotIn("percentual_pontual_no_desvio", calls[0])
+        self.assertIn("BRL 53.4k", html[-1])
+        self.assertIn("BRL 6k", html[-1])
+        self.assertTrue(any("Scenario used: sem_evidencia" in h for h in html))

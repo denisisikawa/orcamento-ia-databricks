@@ -1,23 +1,36 @@
-# Orçamento com IA no Databricks
-Laboratório de FP&A com dados 100% sintéticos, sem dados de empregador ou credenciais.
+# Orçamento com IA no Databricks · Parte 1
+Laboratório de FP&A com dados 100% sintéticos, sem dados de empregador ou credenciais. O caso separa o cálculo financeiro, o resumo baseado na fonte e o uso opcional de IA.
 
-**Pergunta de demonstração:** por que Software ultrapassou o orçamento em julho de 2026?
+**Pergunta:** por que Software ultrapassou o orçamento em julho de 2026?
 
 | Software | Orçado | Realizado | Desvio |
 |---|---:|---:|---:|
-| Julho | R$ 46.000 | R$ 105.400 | R$ 59.400 desfavorável |
-| Janeiro a setembro | R$ 414.000 | R$ 505.200 | R$ 91.200 desfavorável |
+| Julho | R$ 46.000 | R$ 105.400 | R$ 59.400 acima |
+| Janeiro a setembro | R$ 414.000 | R$ 505.200 | R$ 91.200 acima |
 
-Em julho, a implantação pontual de ERP explica R$ 45.000 (PRJ-073). CRM explica R$ 8.400 em volume e reajuste (CTR-072), e Microsoft 365 explica R$ 6.000 em novas licenças (CHG-071).
+A implantação de ERP foi pontual: R$ 45.000 (PRJ-073). Os outros R$ 14.400 vieram de CRM e Microsoft 365 (CTR-072 e CHG-071). Retirar a implantação de um cenário não representa economia realizada; serve para separar o que não deve ser recorrente no forecast.
 
-- [Notebook](Orcamento-IA-Databricks.ipynb): tabela por item, três bridges (item, efeitos e meses), resposta calculada e conversa opcional com `ai_query`.
-- [CSV](data/base_orcamento.csv): 210 linhas; orçamento de janeiro a dezembro, realizado de janeiro a setembro. O quarto trimestre não recebe realizado zero.
-- As causas vêm das notas sintéticas, não de suposições do modelo. SQL/Python calculam; a IA explica. Efeito de quantidade usa preço orçado; efeito de preço usa quantidade realizada. Dados reais exigiriam validação humana e fontes autorizadas.
+## O que foi verificado
+
+- [Notebook](Orcamento-IA-Databricks.ipynb): Python/pandas valida a base, compara orçamento e realizado e monta três pontes (item, efeitos e meses). O SQL é usado apenas para a chamada opcional a `ai_query`. Outubro a dezembro têm orçamento, não realizado zero.
+- [CSV](data/base_orcamento.csv): 210 linhas sintéticas com orçamento de janeiro a dezembro e realizado de janeiro a setembro. A checagem é interna ao CSV; não é reconciliação do razão contábil.
+- **Caso sem evidência:** a nota de Microsoft 365 é retirada só da cópia em memória. Software continua R$ 59.400 acima: R$ 53.400 com referências e R$ 6.000 em aberto, sem causa presumida.
+- **IA opcional:** o endpoint recebe valores e referências. Ele sugere a ordem das evidências e a próxima verificação dentre ações permitidas. O notebook rejeita IDs inexistentes, omitidos ou repetidos e ações incompatíveis; os valores e notas finais vêm da base, não do modelo. Se não houver endpoint, evidência ou uma resposta válida, permanece o resumo calculado. A aprovação continua humana.
+
+**Status:** cálculos, regras e tratamento de respostas inválidas testados localmente, com endpoint simulado. Uma execução nativa de `ai_query` no Databricks **não foi verificada**. Não há uso de Unity Ontology nem atualização automática do forecast neste laboratório.
+
+### Reproduzir os testes locais
+
+```bash
+python -m pip install pandas
+python -m unittest discover -s tests -v
+```
+
+Os testes executam as células do notebook com os controles do Databricks simulados. Não consultam um modelo remoto.
 
 ## Rodar no Databricks Free Edition
-1. Em **Workspace → Create → Git folder**, cole `https://github.com/denisisikawa/orcamento-ia-databricks.git`, provedor **GitHub**, e clique **Create**. Veja a [documentação oficial](https://docs.databricks.com/aws/en/repos/git-operations-with-repos).
-2. Abra **Orcamento-IA-Databricks.ipynb**, selecione **Serverless** e clique **Run all**. O notebook procura o CSV local da pasta e, se necessário, tenta o Raw do GitHub.
-3. Para a resposta por IA, copie o nome de um endpoint de chat disponível em seu workspace para o campo `modelo_ia` e rode as duas últimas células de código. Sem endpoint, o notebook entrega o resumo baseado nas evidências.
-4. Caso não utilize uma pasta Git, importe o notebook e deixe `fonte_csv` vazio para usar o Raw. Se a rede do Free Edition bloquear esse acesso, adicione o CSV como arquivo do workspace e informe o caminho absoluto `/Workspace/…/base_orcamento.csv`.
 
-A execução de `ai_query` depende do modelo, das permissões e da cota da conta. Não há uso obrigatório de Unity Ontology, Genie, credenciais no código ou tabelas persistentes.
+1. Na pasta Git existente, use **Pull** para obter a versão atual. Se ainda não tiver a pasta, abra **Workspace → Create → Git folder**, selecione GitHub e cole `https://github.com/denisisikawa/orcamento-ia-databricks.git`.
+2. Abra **Orcamento-IA-Databricks**, use **Serverless** e clique em **Run all**. Se o CSV não for encontrado na pasta Git e o workspace bloquear o Raw, importe o CSV como arquivo de workspace e informe seu caminho absoluto em `fonte_csv`.
+3. Com **Software** e **julho**, rode primeiro `caso=original`, depois `caso=sem_evidencia`. Compare o total e os itens em aberto.
+4. Para testar o endpoint real, copie o nome de um modelo de chat disponível no **AI Playground** para `modelo_ia` e execute novamente. Confirme se aparece **Rascunho de IA** e se as referências e os valores batem. Não use dados do empregador.
